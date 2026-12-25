@@ -1,0 +1,166 @@
+{
+  "project": "CHAIL",
+  "voices": [
+    "mother",
+    "sister",
+    "daughter",
+    "shawl",
+    "village",
+    "unremembered"
+  ],
+  "motifs": [
+    "red-marks",
+    "white-fabric",
+    "folds",
+    "silence",
+    "names",
+    "memory",
+    "remembrance"
+  ],
+  "fragments": [
+    {
+      "id": "m-01",
+      "voice": "mother",
+      "text": "Fold it twice before you lay it in the cedar chest; the crease is where winter remembers to sleep.",
+      "motifs": ["folds", "memory"]
+    },
+    {
+      "id": "m-02",
+      "voice": "mother",
+      "text": "I never washed out the small red mark near the hem—some stitches are meant to be kept, not explained.",
+      "motifs": ["red-marks", "remembrance"]
+    },
+    {
+      "id": "m-03",
+      "voice": "mother",
+      "text": "White fabric does not forgive haste. Carry it slowly, as you would carry a name through a crowded courtyard.",
+      "motifs": ["white-fabric", "names"]
+    },
+    {
+      "id": "m-04",
+      "voice": "mother",
+      "text": "When the room turns quiet, press your palm to the wool; what we cannot say aloud still keeps its warmth.",
+      "motifs": ["silence", "memory"]
+    },
+    {
+      "id": "s-01",
+      "voice": "sister",
+      "text": "She wore it over her mouth the afternoon the guests left, laughing just enough to hide the thread of red near her cuff.",
+      "motifs": ["red-marks", "silence"]
+    },
+    {
+      "id": "s-02",
+      "voice": "sister",
+      "text": "Between two folds of white cloth, we kept secrets smaller than a needle and sharper than any proverb.",
+      "motifs": ["folds", "white-fabric", "silence"]
+    },
+    {
+      "id": "s-03",
+      "voice": "sister",
+      "text": "Ask the courtyard who borrowed it last and every voice will point to a different door, a different name.",
+      "motifs": ["names", "memory"]
+    },
+    {
+      "id": "s-04",
+      "voice": "sister",
+      "text": "I watched her turn the bright border inward before dusk, as if remembrance could be carried without being seen.",
+      "motifs": ["folds", "remembrance"]
+    },
+    {
+      "id": "d-01",
+      "voice": "daughter",
+      "text": "It is heavier than it looks—not from the wool alone, but from every hand that hesitated before letting it go.",
+      "motifs": ["memory", "white-fabric"]
+    },
+    {
+      "id": "d-02",
+      "voice": "daughter",
+      "text": "Why do the red marks stay brightest where the fabric was folded longest against the dark?",
+      "motifs": ["red-marks", "folds", "remembrance"]
+    },
+    {
+      "id": "d-03",
+      "voice": "daughter",
+      "text": "When I ask whose name belongs in the corner, the answer arrives as a pause longer than the story.",
+      "motifs": ["names", "silence"]
+    },
+    {
+      "id": "d-04",
+      "voice": "daughter",
+      "text": "I hold the white edge to the morning light, hoping to read what was woven before I learned the words for it.",
+      "motifs": ["white-fabric", "remembrance"]
+    },
+    {
+      "id": "sh-01",
+      "voice": "shawl",
+      "text": "I am white ground and patient weight; I measure years not in calendars, but in the oil of wrists and the salt of rain.",
+      "motifs": ["white-fabric", "memory"]
+    },
+    {
+      "id": "sh-02",
+      "voice": "shawl",
+      "text": "Where my corner was pressed against a doorframe, a faint red trace remains—a quiet knot tied in cloth.",
+      "motifs": ["red-marks", "remembrance"]
+    },
+    {
+      "id": "sh-03",
+      "voice": "shawl",
+      "text": "Inside my folds, dust settles gently beside the unspoken sentences dropped between dusk and prayer.",
+      "motifs": ["folds", "silence"]
+    },
+    {
+      "id": "sh-04",
+      "voice": "shawl",
+      "text": "Three names have been whispered into my border; none of them sounded the same twice.",
+      "motifs": ["names", "memory"]
+    },
+    {
+      "id": "v-01",
+      "voice": "village",
+      "text": "It is said that white cloth seen at the edge of the lane before sunrise means someone has kept a promise overnight.",
+      "motifs": ["white-fabric", "remembrance"]
+    },
+    {
+      "id": "v-02",
+      "voice": "village",
+      "text": "By the well, they notice the border first—how a sliver of red outlasts the season it was dyed for.",
+      "motifs": ["red-marks", "memory"]
+    },
+    {
+      "id": "v-03",
+      "voice": "village",
+      "text": "Not every name survives the walk from one roof to the next; some are folded away until nobody asks for them.",
+      "motifs": ["names", "folds"]
+    },
+    {
+      "id": "v-04",
+      "voice": "village",
+      "text": "In the evenings, silence gathers on the low wall like a shawl no one admits to leaving behind.",
+      "motifs": ["silence", "folds"]
+    },
+    {
+      "id": "u-01",
+      "voice": "unremembered",
+      "text": "If my name was sewn into the hem, only the frayed side remembers the shape of the first letter.",
+      "motifs": ["names", "remembrance"]
+    },
+    {
+      "id": "u-02",
+      "voice": "unremembered",
+      "text": "Leave one fold slightly undone; I am what slips between the tidy versions of the afternoon.",
+      "motifs": ["folds", "silence"]
+    },
+    {
+      "id": "u-03",
+      "voice": "unremembered",
+      "text": "They called it blank white fabric because they stopped looking before the grain of the thread spoke back.",
+      "motifs": ["white-fabric", "memory"]
+    },
+    {
+      "id": "u-04",
+      "voice": "unremembered",
+      "text": "Do not erase the red mark at the margin—it is the only proof that I stood close enough to leave a trace.",
+      "motifs": ["red-marks", "remembrance"]
+    }
+  ]
+}
