@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHAIL — The Living Chail</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Full-screen canvas layer for delicate, moving textile threads (never blocks clicks) -->
+    <canvas id="thread-canvas" aria-hidden="true"></canvas>
+
+    <!-- Full-screen foreground memory field for clickable floating words -->
+    <div id="memory-field" aria-label="Living textile of floating memory fragments"></div>
+
+    <!-- Interactive, prominent CHAIL title identity & on-demand project description -->
+    <header id="site-header">
+        <button
+            type="button"
+            id="btn-chail-title"
+            aria-expanded="false"
+            aria-controls="chail-about-panel"
+            aria-label="About CHAIL"
+        >
+            <span class="title-text">CHAIL</span>
+            <span class="title-weave-line" aria-hidden="true"></span>
+        </button>
+
+        <aside
+            id="chail-about-panel"
+            role="region"
+            aria-label="About CHAIL"
+            aria-hidden="true"
+        >
+            <button
+                type="button"
+                id="btn-close-about"
+                aria-label="Close project description"
+            >&times;</button>
+
+            <p class="about-eyebrow">Cultural Memory &amp; Generative Literature</p>
+
+            <p>
+                Chail, also known as Parhony in Pashto, is a traditional shawl deeply connected with the cultural memory of the Pashtun people. In a cultural account shared by Sir Noor Ul Ameen Yousafzai, red marks on the shawl are associated with the remembrance of those who lost their lives in the battle of Shahmansoor. The shawls became a way for mothers, sisters, and wives to remember their loved ones.
+            </p>
+            <p>
+                CHAIL is an experimental work of generative electronic literature that explores memory, inheritance, loss, silence, and remembrance through floating words, interconnected fragments, and fictional literary voices. Here, the shawl becomes more than fabric: it becomes a space where memories are preserved, transformed, and rediscovered.
+            </p>
+        </aside>
+    </header>
+
+    <!-- Memory Constellation Exploration Layer -->
+    <section
+        id="constellation-layer"
+        role="region"
+        aria-label="Memory Constellation"
+        aria-hidden="true"
+    >
+        <canvas id="constellation-canvas" aria-hidden="true"></canvas>
+        <div id="constellation-nodes"></div>
+        <p id="constellation-hint" class="constellation-hint" aria-live="polite"></p>
+        <button
+            type="button"
+            id="btn-exit-constellation"
+            aria-label="Return to the floating-word field"
+        >Return to Drift</button>
+    </section>
+
+    <!-- Discreet central reading overlay (shared by floating field & constellation) -->
+    <main id="reading-space">
+        <section id="fragment-stage" aria-live="polite">
+            <button type="button" id="btn-close-stage" aria-label="Close fragment">&times;</button>
+            <div id="active-context"></div>
+            <div id="fragments-container"></div>
+        </section>
+
+        <!-- Minimal ambient & personal thread controls -->
+        <section id="actions" aria-label="Exploration Controls">
+            <button type="button" id="btn-my-thread">Follow a Thread</button>
+            <button type="button" id="btn-pause" aria-pressed="false">Pause Drift</button>
+            <div class="sound-control-group" role="group" aria-label="Soundscape controls">
+                <button type="button" id="btn-sound" aria-pressed="false">Sound: Off</button>
+                <input
+                    type="range"
+                    id="sound-volume"
+                    min="0"
+                    max="100"
+                    value="40"
+                    aria-label="Soundscape volume"
+                    title="Soundscape volume"
+                >
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
